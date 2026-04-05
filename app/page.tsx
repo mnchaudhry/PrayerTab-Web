@@ -1,65 +1,71 @@
-import Image from "next/image";
+import { APP_NAME, INSTALL_URL, SUPPORT_EMAIL, TAGLINE } from "@/lib/site";
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+    <div className="site-container">
+      <section className="hero-shell">
+        <span className="eyebrow">Islamic New Tab Extension</span>
+        <h1 className="hero-title">A digital sanctuary for your daily browser rhythm.</h1>
+        <p className="hero-subtitle">
+          {TAGLINE} {APP_NAME} keeps salah awareness, reflection, and intentional focus in one calm interface.
+        </p>
+        <div className="hero-actions">
+          <a className="install-btn" href={INSTALL_URL} target="_blank" rel="noreferrer noopener">
+            Install {APP_NAME}
+          </a>
+          <a className="ghost-btn" href="#issue-help">
+            Having an issue?
+          </a>
+        </div>
+      </section>
+
+      <section className="section-grid" aria-label="Core capabilities">
+        <article className="glass-card span-4">
+          <h3>Prayer-Aware Timeline</h3>
+          <p>See next prayer at a glance with live countdown and daily completion tracking in one card.</p>
+        </article>
+        <article className="glass-card span-4">
+          <h3>Reflection & Dhikr</h3>
+          <p>Daily ayah, dhikr counters, and intention tools designed to keep your tab spiritually useful.</p>
+        </article>
+        <article className="glass-card span-4">
+          <h3>Local-First Privacy</h3>
+          <p>Your settings and routine data remain on-device. No ads, no profiling, and transparent permissions.</p>
+        </article>
+      </section>
+
+      <section className="section-grid" aria-label="Product proof">
+        <article className="glass-card span-6">
+          <h3>Built for Real Daily Use</h3>
+          <p>
+            Lightweight widgets, location-based prayer times, qibla helper, and a distraction-free layout tuned for
+            desktop flow.
           </p>
+        </article>
+        <article className="glass-card span-6">
+          <h3>Install in Seconds</h3>
+          <p>
+            Add {APP_NAME} to Chrome, open a new tab, and start with a calm setup focused on what matters each day.
+          </p>
+          <div className="hero-actions" style={{ marginTop: "0.9rem" }}>
+            <a className="install-btn" href={INSTALL_URL} target="_blank" rel="noreferrer noopener">
+              Install Extension
+            </a>
+          </div>
+        </article>
+      </section>
+
+      <section id="issue-help" className="glass-card" aria-label="Issue help" style={{ marginTop: "1.1rem" }}>
+        <h3>Having an Issue?</h3>
+        <p>
+          Use the in-extension settings and permissions first. If a problem remains, email {SUPPORT_EMAIL} with the
+          subject: {APP_NAME} - Issue Report.
+        </p>
+        <div className="issue-box">
+          <h3>Helpful details to include</h3>
+          <p>Browser version, extension version, and a short description of what you expected vs what happened.</p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
+      </section>
     </div>
   );
 }
