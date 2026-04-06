@@ -1,0 +1,76 @@
+.installGrid {
+  display: grid;
+  gap: 2.5rem;
+  align-items: center;
+  grid-template-columns: 1fr;
+}
+
+.heading {
+  margin-top: 0;
+  line-height: 1.2;
+}
+
+.installSteps {
+  margin-top: 2.25rem;
+  display: grid;
+  gap: 1.25rem;
+}
+
+.installStep {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.stepIndex {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 999px;
+  border: 1px solid rgb(244 213 147 / 0.3);
+  display: grid;
+  place-items: center;
+  color: var(--color-primary);
+  font-family: var(--font-display), serif;
+  font-size: 1.15rem;
+}
+
+.stepText {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.installMainCta {
+  margin-top: 2.25rem;
+  display: inline-flex;
+}
+
+.supportPanel {
+  padding: 2.25rem;
+  border-radius: 2rem;
+  border-width: 1px;
+  border-style: solid;
+  border-color: rgb(255 255 255 / 0.06);
+  background: var(--color-surface-container);
+}
+
+.supportTitle {
+  margin: 0;
+  font-family: var(--font-display), serif;
+  font-size: 2rem;
+}
+
+.supportText {
+  color: rgb(235 225 215 / 0.6);
+}
+
+.supportLink {
+  display: inline-block;
+  margin-bottom: 1rem;
+  color: var(--color-primary);
+}
+
+@media (min-width: 1024px) {
+  .installGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

@@ -6,4 +6,5 @@ export const INSTALL_URL = "https://example.com/install-prayertab";
 export const COMPANY_NAME = "Opsin Technologies";
 export const SUPPORT_EMAIL = "company@opstintechnologies.com";
 
-export const TAGLINE = "A spiritual new-tab sanctuary for focused Muslim workflows.";
+export const TAGLINE =
+	"PrayerTab replaces your new tab with prayer times, Qibla, daily ayah, dhikr, and focus widgets for your day.";
